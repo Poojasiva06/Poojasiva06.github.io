@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Pooja S — Software Developer with experience in Java, backend development, REST APIs and cloud fundamentals.">
+  <title>Pooja S | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#17211d;--muted:#68756e;--paper:#f8faf8;--white:#fff;--line:#e5ebe6;--green:#246b52;--mint:#e9f3ed;--lime:#c9e7d2;--shadow:0 20px 60px rgba(25,55,39,.08)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line);background:rgba(248,250,248,.9);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}
+    nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{font:800 19px Manrope,sans-serif;letter-spacing:-.7px}.brand span{color:var(--green)}
+    .navlinks{display:flex;gap:27px;align-items:center;font-size:13px;color:#536159}.navlinks a:hover{color:var(--green)}.nav-cta{padding:10px 16px;border:1px solid #cbd8ce;border-radius:9px;color:var(--green);font-weight:700}
+    .hero{padding:68px 0 62px;display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center}
+    .eyebrow{display:inline-flex;gap:9px;align-items:center;color:var(--green);background:var(--mint);border:1px solid #d8e9dd;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:700;letter-spacing:.3px}
+    .dot{width:7px;height:7px;background:#48a778;border-radius:50%}
+    h1,h2,h3{font-family:Manrope,sans-serif;letter-spacing:-1.5px;line-height:1.13}h1{font-size:clamp(43px,6vw,69px);margin:24px 0 18px;max-width:680px}h1 em{font-style:normal;color:var(--green)}
+    .lead{font-size:17px;color:var(--muted);max-width:610px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:10px;font-weight:700;font-size:14px;transition:.2s}.primary{background:var(--green);color:white;box-shadow:0 8px 18px rgba(36,107,82,.18)}.primary:hover{transform:translateY(-2px);background:#19563f}.secondary{border:1px solid var(--line);background:white}.secondary:hover{border-color:#a9c4b1}
+    .hero-card{background:linear-gradient(145deg,#edf5ef,#e4f0e8);border:1px solid #dce9df;border-radius:24px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden;min-height:350px}
+    .hero-card:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(36,107,82,.12);border-radius:50%;right:-80px;top:-85px;box-shadow:0 0 0 25px rgba(36,107,82,.035),0 0 0 52px rgba(36,107,82,.025)}
+    .monogram{width:68px;height:68px;border-radius:18px;background:var(--green);color:white;display:grid;place-items:center;font:800 25px Manrope;margin-bottom:48px}
+    .card-label{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#668171;font-weight:700}.hero-card h3{font-size:27px;margin:8px 0 12px;max-width:260px}.hero-card p{color:#63766a;font-size:14px;max-width:275px}
+    .mini-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.mini-tags span{background:rgba(255,255,255,.72);border:1px solid #d8e6db;padding:6px 10px;border-radius:7px;font-size:11px;font-weight:700;color:#42604d}
+    section{padding:48px 0;border-top:1px solid var(--line)}.section-kicker{font-size:11px;text-transform:uppercase;letter-spacing:1.8px;color:var(--green);font-weight:800}.section-title{font-size:clamp(30px,4vw,42px);margin:10px 0 14px}.section-intro{color:var(--muted);max-width:640px;margin:0 0 24px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px}.about-copy p{color:var(--muted);margin:0 0 15px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:19px;background:white;border:1px solid var(--line);border-radius:13px}.fact strong{display:block;font:700 14px Manrope;margin-bottom:4px}.fact small{color:var(--muted);font-size:12px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.skill{padding:18px;background:white;border:1px solid var(--line);border-radius:14px}.skill h3{font-size:16px;letter-spacing:-.3px;margin:0 0 10px}.skill p{font-size:13px;color:var(--muted);margin:0}
+    .timeline{border-left:1px solid #cddbd0;margin:28px 0 0 7px;padding-left:27px}.timeline-item{position:relative;padding:0 0 29px}.timeline-item:before{content:"";position:absolute;left:-33px;top:7px;width:11px;height:11px;background:var(--green);border:3px solid var(--paper);border-radius:50%;box-shadow:0 0 0 1px #9bb9a4}.timeline-item h3{font-size:18px;letter-spacing:-.4px;margin:0 0 4px}.meta{font-size:12px;color:var(--green);font-weight:700}.timeline-item p{color:var(--muted);font-size:14px;margin:8px 0 0;max-width:700px}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.project{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;min-height:250px}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}.project-icon{width:42px;height:42px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--green);font-size:20px}.project-type{font-size:10px;color:var(--muted);letter-spacing:1.2px;text-transform:uppercase;font-weight:800}.project h3{font-size:20px;letter-spacing:-.5px;margin:0 0 9px}.project p{font-size:13px;color:var(--muted);margin:0 0 20px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.chips span{font-size:10px;font-weight:700;color:#4e6857;background:#f0f5f1;border-radius:6px;padding:5px 8px}
+    .edu{background:white;border:1px solid var(--line);border-radius:15px;padding:23px;display:flex;justify-content:space-between;gap:20px;align-items:center}.edu h3{font-size:17px;letter-spacing:-.3px;margin:0 0 5px}.edu p{font-size:13px;color:var(--muted);margin:0}.year{white-space:nowrap;color:var(--green);font-size:12px;font-weight:800}
+    .contact{background:#edf5ef;border:1px solid #dce9df;border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font-size:34px;margin:8px 0}.contact p{color:var(--muted);max-width:490px;margin:0}
+    footer{padding:28px 0;color:#7b887f;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:760px){.navlinks a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr;gap:35px;padding:70px 0}.hero-card{min-height:300px}.about-grid{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr}.contact{padding:28px;display:block}.contact .btn{margin-top:20px}.edu{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column}}
+    @media(max-width:430px){.skill-grid{grid-template-columns:1fr}.wrap{width:min(100% - 32px,1120px)}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">POOJA SIVAKUMAR<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's connect ↗</a></div></nav></div></header>
+<main>
+  <div class="wrap" id="home"><div class="hero">
+    <div><div class="eyebrow"><span class="dot"></span> SOFTWARE DEVELOPER</div>
+      <h1>Hi, I'm Pooja.<br>I build with <em>purpose.</em></h1>
+      <p class="lead">A software developer with a foundation in backend development, Java and REST APIs. I enjoy learning new technologies and building practical, reliable solutions.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="hero-card"><div class="monogram">PS</div><div class="card-label">A little about my work</div><h3>Curious mind.<br>Practical builder.</h3><p>Focused on clean backend fundamentals, continuous learning and thoughtful problem solving.</p><div class="mini-tags"><span>Java</span><span>REST APIs</span><span>SQL</span><span>AWS basics</span></div></aside>
+  </div></div>
+  <section id="about"><div class="wrap"><div class="section-kicker">01 / ABOUT</div><h2 class="section-title">A little about me</h2><div class="about-grid"><div class="about-copy"><p>I'm Pooja Sivakumar, an Electronics and Communication Engineering graduate who has moved into software development. My experience has introduced me to backend development practices and the tools used to build and support Java-based applications.</p><p>I bring a willingness to learn, a practical approach to problem solving and an interest in strengthening my skills across software engineering and cloud technologies.</p></div><div class="facts"><div class="fact"><strong>Backend development</strong><small>Java · Spring Boot fundamentals</small></div><div class="fact"><strong>API fundamentals</strong><small>REST · Testing concepts</small></div><div class="fact"><strong>Database</strong><small>SQL</small></div><div class="fact"><strong>Cloud</strong><small>AWS fundamentals</small></div></div></div></div></section>
+  <section id="skills"><div class="wrap"><div class="section-kicker">02 / TOOLKIT</div><h2 class="section-title">Skills & technologies</h2><p class="section-intro">Technologies and tools I've worked with or studied as part of my development journey.</p><div class="skill-grid">
+    <div class="skill"><h3>Programming</h3><p>Java, C programming, object-oriented programming fundamentals.</p></div>
+    <div class="skill"><h3>Backend & APIs</h3><p>Spring Boot fundamentals, REST APIs, microservices concepts and backend application development.</p></div>
+    <div class="skill"><h3>Database</h3><p>SQL and relational database fundamentals.</p></div>
+    <div class="skill"><h3>Cloud</h3><p>AWS foundational knowledge and cloud concepts.</p></div>
+    <div class="skill"><h3>Developer tools</h3><p>Git, Maven, Spring Tool Suite (STS).</p></div>
+    <div class="skill"><h3>Ways of working</h3><p>Problem solving, collaboration, adaptability and continuous learning.</p></div>
+  </div></div></section>
+  <section id="experience"><div class="wrap"><div class="section-kicker">03 / EXPERIENCE</div><h2 class="section-title">Where I've been</h2><div class="timeline"><div class="timeline-item"><h3>Backend Developer · Wipro</h3><div class="meta">March 2025 – Present</div><p>Working in a Java-focused project environment. Building familiarity with backend development workflows, Java fundamentals, REST APIs and supporting development tools. Add your exact project responsibilities and achievements here before publishing.</p></div></div></div></section>
+  <section id="projects"><div class="wrap"><div class="section-kicker">04 / SELECTED WORK</div><h2 class="section-title">Projects I've explored</h2><p class="section-intro">A selection of academic projects that reflect my interest in technology and practical problem solving.</p><div class="project-grid">
+    <article class="project"><div class="project-top"><div class="project-icon">⌁</div><span class="project-type">IoT · Academic</span></div><h3>IoT-based Smart Street Light System</h3><p>An intelligent street-lighting concept using sensor input and a microcontroller to automate lighting based on surrounding conditions.</p><div class="chips"><span>Arduino</span><span>ESP8266</span><span>LDR sensor</span><span>IoT</span></div></article>
+    <article class="project"><div class="project-top"><div class="project-icon">◈</div><span class="project-type">Image processing · Academic</span></div><h3>Image Processing & 3D Reconstruction of Submerged Features</h3><p>An academic project exploring image processing and 3D reconstruction techniques to represent submerged features.</p><div class="chips"><span>Image processing</span><span>3D reconstruction</span><span>3D Zephyr</span></div></article>
+    <article class="project"><div class="project-top"><div class="project-icon">▤</div><span class="project-type">Database · SQL</span></div><h3>Travel Management System</h3><p>A database project for managing travel-related information such as bookings, customers and trip details using SQL. Add the specific features and queries you implemented to make this project description more precise.</p><div class="chips"><span>SQL</span><span>Database design</span><span>Queries</span></div></article>
+  </div></div></section>
+  <section id="education"><div class="wrap"><div class="section-kicker">05 / EDUCATION</div><h2 class="section-title">Education</h2><div class="edu"><div><h3>B.E. — Electronics and Communication Engineering</h3><p>Velammal Institute of Technology, Thiruvallur · Anna University</p></div><div class="year">2020 — 2024</div></div></div></section>
+  <section id="contact"><div class="wrap"><div class="contact"><div><div class="section-kicker">06 / CONTACT</div><h2>Let's connect.</h2><p>I'm happy to connect about software development opportunities, projects and learning. Reach out and say hello.</p></div><p style="margin:18px 0 14px;font-size:15px;color:#536159">Email: <span style="color:#246b52;font-weight:700">poojasiva615@gmail.com</span></p>
+      <div class="actions">
+        <a class="btn secondary" href="https://www.linkedin.com/in/pooja-s615" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn secondary" href="https://github.com/Poojasiva06" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Pooja S. Made with care.</span><span><a href="https://www.linkedin.com/in/pooja-s615" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/Poojasiva06" target="_blank" rel="noopener noreferrer">GitHub</a> · Software Developer · India</span></div></footer>
+</body></html>
